@@ -13,3 +13,4 @@ sh 'git --version'
 }
 }
 }
+// Test du déclenchement automatique par webhook GitHub
